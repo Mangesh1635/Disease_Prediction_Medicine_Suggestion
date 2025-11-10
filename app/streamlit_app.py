@@ -162,19 +162,19 @@ disease_med_df = load_medicine_mapping()  # now includes Disease_norm
 # UI
 # =========================
 st.title("AI-Driven Hospital Digital Twin — Disease Prediction & Inventory Check")
-st.markdown("Predict disease from symptoms → recommend medicines → check inventory (digital twin).")
+st.markdown("Predict disease from symptoms → recommend medicines → check inventory.")
 
 # 1) Input mode
 st.sidebar.header("Input Options")
 input_mode = st.sidebar.radio(
-    "Symptom Input Mode",
-    ["Multi-select (structured)", "Free-text (natural language)"]
+    "Enter Symptoms from",
+    ["Options", "Type"]
 )
 
 selected_features = []
 input_vector = [0] * len(FEATURES)
 
-if input_mode == "Multi-select (structured)":
+if input_mode == "Options":
     # Keep native feature names for zero mismatch with the model
     selected_features = st.multiselect("Select symptoms you observe", FEATURES, default=[])
     input_vector = build_binary_vector(selected_features, FEATURES)
@@ -193,14 +193,6 @@ else:
     if text.strip():
         if matched:
             st.success("Matched: " + ", ".join(m.replace("_", " ") for m in matched))
-        if fuzzy_pairs:
-            st.info(
-                "Fuzzy matches: " +
-                ", ".join(f"“{a}” → “{b.replace('_',' ')}”" for a, b in fuzzy_pairs)
-            )
-        if unmatched:
-            short_unmatched = ", ".join(unmatched[:8]) + (" ..." if len(unmatched) > 8 else "")
-            st.warning("Not recognized: " + short_unmatched)
 
     selected_features = matched
     input_vector = build_binary_vector(selected_features, FEATURES)
@@ -211,7 +203,7 @@ if st.button("Predict Disease"):
         st.error("Please select or type at least one valid symptom.")
     else:
         x = np.array(input_vector).reshape(1, -1)
-        st.subheader("Predicted disease(s):")
+        st.subheader("Predicted diseases")
 
         if hasattr(model, "predict_proba"):
             try:
@@ -259,12 +251,12 @@ if st.button("Predict Disease"):
             sep = '|' if '|' in str(meds_field) else ','
             med_list = [m.strip() for m in str(meds_field).split(sep) if str(m).strip()]
 
-            st.subheader("Recommended medicines:")
+            st.subheader("Recommended medicines")
             for m in med_list:
                 st.write(f"• {m}")
 
             # 4) Inventory check
-            st.subheader("Inventory availability (Digital Twin)")
+            st.subheader("Availability in nearest Medical")
             inv = load_inventory()
             merged = []
             for med in med_list:
@@ -294,12 +286,12 @@ if st.button("Predict Disease"):
                     st.info(f"{med} — {txt}")
 
             # Summary / action
-            low = [m for m, t, _ in merged if ("Low" in t or "Out" in t or "Not found" in t)]
-            if low:
-                st.markdown("### ⚠️ Action recommended")
-                st.write("The following medicines need attention (low or unavailable):")
-                for m in low:
-                    st.write(f"- {m}")
+            # low = [m for m, t, _ in merged if ("Low" in t or "Out" in t or "Not found" in t)]
+            # if low:
+            #     # st.markdown("### ⚠️ Action recommended")
+            #     # st.write("The following medicines need attention (low or unavailable):")
+            #     for m in low:
+            #         st.write(f"- {m}")
 
 # =========================
 # Sidebar: Inventory tools
@@ -311,11 +303,11 @@ if st.sidebar.button("Show full inventory"):
     st.subheader("Full Inventory")
     st.dataframe(inv_all)
 
-if st.sidebar.button("Simulate consumption: use 1 unit for each medicine"):
-    inv_all = load_inventory().copy()
-    inv_all['stock_remaining'] = inv_all['stock_remaining'].apply(lambda x: max(0, int(x) - 1))
-    inv_all.to_csv(INVENTORY_PATH, index=False)
-    st.success("Simulated consumption: decremented each medicine by 1 unit. Refresh to see updated inventory.")
+# if st.sidebar.button("Simulate consumption: use 1 unit for each medicine"):
+#     inv_all = load_inventory().copy()
+#     inv_all['stock_remaining'] = inv_all['stock_remaining'].apply(lambda x: max(0, int(x) - 1))
+#     inv_all.to_csv(INVENTORY_PATH, index=False)
+#     st.success("Simulated consumption: decremented each medicine by 1 unit. Refresh to see updated inventory.")
 
 st.write("----")
-st.caption("Model trained on provided Training/Testing CSVs. Inventory is synthetic; update data/inventory.csv to reflect a real hospital.")
+# st.caption("Model trained on provided Training/Testing CSVs. Inventory is synthetic; update data/inventory.csv to reflect a real hospital.")
