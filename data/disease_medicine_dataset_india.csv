@@ -1,0 +1,42 @@
+Disease,Common_Medicines,Type,Description,Prescription_Required,Common_Brand_Names (India)
+Fungal infection,"Clotrimazole, Fluconazole, Ketoconazole",Antifungal,Treats fungal skin and systemic infections,Yes,"Candid, Flucos, Ketoderm"
+Allergy,"Cetirizine, Loratadine, Levocetirizine",Antihistamine,Relieves allergic symptoms,No,"Cetzine, Lorfast, Allegra"
+GERD,"Pantoprazole, Omeprazole, Ranitidine",Proton pump inhibitor / H2 blocker,Reduces stomach acid,No,"Pantocid, Omez, Aciloc"
+Chronic cholestasis,Ursodeoxycholic acid,Hepatoprotective,Improves bile flow and liver function,Yes,"Urso, Udiliv"
+Drug Reaction,"Antihistamines, Corticosteroids",Anti-allergic / Anti-inflammatory,Treats allergic drug reactions,Yes,"Avil, Wysolone"
+Peptic ulcer diseae,"Omeprazole, Sucralfate, Ranitidine",Antacid / PPI,Reduces stomach acid and protects mucosa,No,"Omez, Sucral, Aciloc"
+AIDS,"Tenofovir, Lamivudine, Efavirenz",Antiretroviral,Controls HIV infection,Yes,"TLE, Viraday"
+Diabetes,"Metformin, Glimepiride, Insulin",Antidiabetic,Controls blood sugar,Yes,"Glycomet, Amaryl, Human Actrapid"
+Gastroenteritis,"ORS, Metronidazole, Ciprofloxacin",Antibiotic / Antiparasitic,Treats bacterial/amoebic infection,Yes,"Flagyl, Ciplox"
+Bronchial Asthma,"Salbutamol, Budesonide, Montelukast",Bronchodilator / Steroid,Opens airways and reduces inflammation,Yes,"Asthalin, Budecort, Montair"
+Hypertension,"Amlodipine, Telmisartan, Losartan",Antihypertensive,Lowers blood pressure,Yes,"Amlong, Telma, Losar"
+Migraine,"Sumatriptan, Propranolol, Naproxen",Analgesic / Beta-blocker,Relieves migraine pain and prevents attacks,Yes,"Suminat, Inderal, Naprosyn"
+Cervical spondylosis,"NSAIDs, Muscle relaxants, Physiotherapy",Analgesic / Relaxant,Relieves neck pain and stiffness,No,"Brufen, Myospaz"
+Paralysis (brain hemorrhage),"Physiotherapy, Aspirin, Clopidogrel",Antiplatelet / Rehab,Prevents stroke recurrence and aids recovery,Yes,"Ecosprin, Clopitab"
+Jaundice,"Liv 52, Ursodeoxycholic acid",Hepatoprotective,Supports liver function,No,"Liv 52, Udiliv"
+Malaria,"Chloroquine, Artemether, Lumefantrine",Antimalarial,Treats malaria infection,Yes,"Lariago, Coartem"
+Chicken pox,"Paracetamol, Calamine lotion, Acyclovir",Antiviral / Symptomatic,Reduces fever and itching,No,"Dolo-650, Calosoft, Zovirax"
+Dengue,"Paracetamol, IV Fluids, Platelet support",Supportive,Manages fever and hydration,No,"Dolo-650, Electral"
+Typhoid,"Cefixime, Azithromycin, Ofloxacin",Antibiotic,Treats Salmonella infection,Yes,"Taxim-O, Azithral, Oflox"
+Hepatitis A,"Rest, Paracetamol, Hepatoprotectives",Supportive,Manages viral hepatitis symptoms,No,Liv 52
+Hepatitis B,"Tenofovir, Entecavir",Antiviral,Controls HBV replication,Yes,"Tenvir, Entecavir"
+Hepatitis C,"Sofosbuvir, Daclatasvir",Antiviral,Cures HCV infection,Yes,"SoviHep, DaciHep"
+Hepatitis D,Interferon alpha,Antiviral,Reduces viral replication,Yes,Pegasys
+Hepatitis E,"Rest, Supportive therapy",Supportive,Self-limiting viral infection,No,-
+Alcoholic hepatitis,"Prednisolone, Pentoxifylline",Anti-inflammatory,Reduces liver inflammation,Yes,"Wysolone, Trental"
+Tuberculosis,"Isoniazid, Rifampicin, Pyrazinamide, Ethambutol",Antitubercular,Treats tuberculosis infection,Yes,"AKT-4, Macox Plus"
+Common Cold,"Cetirizine, Paracetamol, Dextromethorphan",Antihistamine / Symptomatic,Relieves cold symptoms,No,"Cetzine, Dolo Cold, Benadryl"
+Pneumonia,"Amoxicillin, Azithromycin, Ceftriaxone",Antibiotic,Treats bacterial pneumonia,Yes,"Augmentin, Azithral, Monocef"
+Dimorphic hemmorhoids(piles),"Lignocaine, Diosmin, Fiber supplements",Topical / Supportive,Reduces pain and swelling,No,"Anovate, Daflon"
+Heart attack,"Aspirin, Clopidogrel, Atorvastatin",Antiplatelet / Statin,Prevents further clots and reduces cholesterol,Yes,"Ecosprin, Clopitab, Atorva"
+Varicose veins,"Diosmin, Compression therapy",Venotonic,Improves vein tone and reduces pain,No,Daflon
+Hypothyroidism,Levothyroxine,Hormone replacement,Replaces thyroid hormone,Yes,"Thyronorm, Eltroxin"
+Hyperthyroidism,"Methimazole, Propylthiouracil",Antithyroid,Reduces thyroid hormone levels,Yes,Neomercazole
+Hypoglycemia,"Glucose, Dextrose infusion",Carbohydrate,Raises blood sugar,No,Glucon-D
+Osteoarthritis,"Paracetamol, Diclofenac, Glucosamine",Analgesic / Supplement,Reduces joint pain and stiffness,No,"Voveran, Jointace"
+Arthritis,"NSAIDs, Methotrexate, Steroids",Anti-inflammatory / DMARD,Reduces joint inflammation,Yes,"HCQS, Wysolone"
+(vertigo) Paroymsal  Positional Vertigo,"Betahistine, Cinnarizine",Antivertigo,Relieves vertigo and dizziness,No,"Vertin, Stugeron"
+Acne,"Clindamycin, Benzoyl Peroxide, Retinoids",Antibacterial / Topical,Treats acne and pimples,No,"Clindac, Brevoxyl, Retino-A"
+Urinary tract infection,"Nitrofurantoin, Ciprofloxacin, Cefixime",Antibiotic,Treats bacterial UTI,Yes,"Nitrofur, Ciplox, Taxim-O"
+Psoriasis,"Methotrexate, Coal Tar, Calcipotriol",Immunosuppressant / Topical,Reduces scaling and inflammation,Yes,"HCQS, Daivonex"
+Impetigo,"Mupirocin, Fusidic acid",Antibacterial,Treats bacterial skin infection,Yes,"T-Bact, Fucidin"

@@ -1,0 +1,89 @@
+medicine_name,stock_remaining,reorder_level
+Clotrimazole,100,18
+Fluconazole,268,17
+Ketoconazole,104,21
+Cetirizine,69,43
+Loratadine,186,42
+Levocetirizine,18,57
+Pantoprazole,100,32
+Omeprazole,119,33
+Ranitidine,212,46
+Ursodeoxycholic acid,85,44
+Antihistamines,97,53
+Corticosteroids,149,49
+Sucralfate,128,31
+Tenofovir,147,36
+Lamivudine,255,44
+Efavirenz,291,10
+Metformin,189,44
+Glimepiride,274,46
+Insulin,158,56
+ORS,19,23
+Metronidazole,250,12
+Ciprofloxacin,233,10
+Salbutamol,46,14
+Budesonide,56,35
+Montelukast,167,23
+Amlodipine,185,48
+Telmisartan,268,36
+Losartan,187,18
+Sumatriptan,172,24
+Propranolol,48,24
+Naproxen,52,35
+NSAIDs,241,51
+Muscle relaxants,128,22
+Physiotherapy,132,41
+Aspirin,18,48
+Clopidogrel,164,58
+Liv 52,271,41
+Chloroquine,86,13
+Artemether,11,39
+Lumefantrine,239,46
+Paracetamol,262,32
+Calamine lotion,50,48
+Acyclovir,89,54
+IV Fluids,261,24
+Platelet support,32,52
+Cefixime,203,38
+Azithromycin,78,45
+Ofloxacin,47,22
+Rest,0,41
+Hepatoprotectives,51,16
+Entecavir,103,31
+Sofosbuvir,257,37
+Daclatasvir,188,11
+Interferon alpha,215,51
+Supportive therapy,41,54
+Prednisolone,159,15
+Pentoxifylline,199,37
+Isoniazid,267,37
+Rifampicin,268,53
+Pyrazinamide,212,53
+Ethambutol,249,29
+Dextromethorphan,187,39
+Amoxicillin,293,20
+Ceftriaxone,210,37
+Lignocaine,205,34
+Diosmin,234,48
+Fiber supplements,50,42
+Atorvastatin,277,10
+Compression therapy,214,36
+Levothyroxine,249,22
+Methimazole,185,50
+Propylthiouracil,38,12
+Glucose,154,48
+Dextrose infusion,12,15
+Diclofenac,62,17
+Glucosamine,6,36
+Methotrexate,126,18
+Steroids,133,46
+Betahistine,60,42
+Cinnarizine,136,51
+Clindamycin,78,53
+Benzoyl Peroxide,160,33
+Retinoids,286,24
+Nitrofurantoin,258,41
+Coal Tar,228,41
+Calcipotriol,38,33
+Mupirocin,25,50
+Fusidic acid,132,58
